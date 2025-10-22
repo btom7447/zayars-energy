@@ -47,6 +47,7 @@ export default function Header() {
                         alt="Zayars Energy Logo"
                         width={24}
                         height={24}
+                        unoptimized
                         className="w-12 lg:w-18 h-auto object-cover"
                     />
                     <p
@@ -74,6 +75,7 @@ export default function Header() {
                             alt="Menu Icon"
                             width={24}
                             height={24}
+                            unoptimized
                             className="w-5 h-auto object-cover"
                         />
                     )}

@@ -13,7 +13,7 @@ import PartnersSection from "@/components/PartnersSection";
 
 export default function Home() {
   return (
-    <>
+    <div className="w-full overflow-hidden">
       <HeroSection />
       <AboutSection />
       <TeamSection />
@@ -26,6 +26,6 @@ export default function Home() {
       <BrandSection />
       <BlogSection />
       <ContactSection />
-    </>
+    </div>
   );
 }
